@@ -1,41 +1,41 @@
 {
-  "session": "2026-12-15",
+  "session": "2026-12-16",
   "directory_times": {
-    "nasdaqlisted": "2026-12-15T21:31:00-05:00",
-    "otherlisted": "2026-12-15T21:31:00-05:00"
+    "nasdaqlisted": "2026-12-16T21:31:00-05:00",
+    "otherlisted": "2026-12-16T21:31:00-05:00"
   },
-  "listed": 5095,
+  "listed": 5094,
   "fresh": 5043,
-  "liquid": 1617,
-  "with_history": 1617,
-  "technical_ready": 1410,
-  "candidate_setups": 7,
+  "liquid": 1626,
+  "with_history": 1626,
+  "technical_ready": 1440,
+  "candidate_setups": 52,
   "quotes_checked": 0,
-  "revision": "oovl8acu4pconq16mv7iflpoke2t3d27",
+  "revision": "9kihg8nulb41nbgqlkjblhqokhogkohl",
   "history_revision": "r027ltu0knvp5rv5v984j61vg5mapjk2",
   "price_source": "DoltHub post-no-preference/stocks",
-  "selected": 7,
-  "new_this_run": 7,
+  "selected": 20,
+  "new_this_run": 20,
   "daily_limit": 20,
-  "selected_long": 4,
-  "selected_short": 3,
+  "selected_long": 18,
+  "selected_short": 2,
   "etfs_selected": 0,
   "news": "SEC earnings only",
   "edgar": "disabled",
   "edgar_lookups": 0,
   "mode": "paper",
   "venues": {
-    "NASDAQ": 2861,
+    "NASDAQ": 2860,
     "NYSE": 1978,
     "NYSE American": 256
   },
-  "paper_active": 19,
-  "paper_resolved": 197,
+  "paper_active": 31,
+  "paper_resolved": 205,
   "paper_metrics_R_weighted": {
-    "n": 65,
-    "pf": 0.7727,
-    "win": 0.4154,
-    "avg_r": -0.1134
+    "n": 69,
+    "pf": 0.7107,
+    "win": 0.4058,
+    "avg_r": -0.1486
   },
   "unconfirmed_telegram": 0
 }
